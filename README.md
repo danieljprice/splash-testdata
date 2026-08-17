@@ -1,6 +1,6 @@
 # splash-testdata
 
-Contains files and data for [SPLASH](https://github.com/danieljprice/splash) command line interface and render regression tests.
+Contains files and data for command line interface and render regression tests of [SPLASH](https://github.com/danieljprice/splash).
 
 Github actions running on the SPLASH repo clone this repository at **latest `main`**. The repo should contain only small data files.
 
@@ -12,7 +12,7 @@ Github actions running on the SPLASH repo clone this repository at **latest `mai
 | `control_images/*.png` | Reference PNGs   |
 | `expected_hashes.json` | Source of truth: `imagehash.phash` hex strings + Hamming tolerances |
 
-## Updating goldens
+## Updating reference images
 
 1. Best to re-render on **Linux** rather than Mac as default fonts differ.
 2. Replace files under `control_images/` as needed.
