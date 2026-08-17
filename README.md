@@ -1,23 +1,26 @@
 # splash-testdata
 
-Contains files and data for command line interface and render regression tests of [SPLASH](https://github.com/danieljprice/splash).
+Fixtures for [SPLASH](https://github.com/danieljprice/splash) CLI / render regression tests.
 
-Github actions running on the SPLASH repo clone this repository at **latest `main`**. The repo should contain only small data files.
+SPLASH CI clones this repository at **latest `main`** (no pinned release). Keep dumps small (a few MB). Do not add 100 MB science snapshots here.
 
 ## Layout
 
 | Path | Purpose |
 |------|---------|
-| `config/render_testing.{defaults,limits,units}` | Splash prefix files for deterministic CLI renders |
-| `control_images/*.png` | Reference PNGs   |
+| `datafiles/binary_00000` | Small Phantom dump (~3 MB; 42255 gas, 2 sinks) used by CI |
+| `config/render_testing.{defaults,limits,units}` | Splash prefix files for this dump |
+| `control_images/*.png` | Reference PNGs for perceptual-hash comparison |
 | `expected_hashes.json` | Source of truth: `imagehash.phash` hex strings + Hamming tolerances |
 
-## Updating reference images
+## Updating goldens
 
-1. Best to re-render on **Linux** rather than Mac as default fonts differ.
+1. Re-render on **Linux** (`ubuntu-latest` or similar), never treat macOS splash output as goldens (fonts/cairo differ).
 2. Replace files under `control_images/` as needed.
 3. Recompute hashes with `imagehash.phash` and update `expected_hashes.json`.
-4. Commit and push to `main`. Splash github actions will pick up the change on the next run.
+4. Commit and push to `main`. Splash CI picks up the change on the next run.
+
+Current `control_images/` (except `badplot.png`) were rendered from `datafiles/binary_00000` with the prefix files in `config/`. macOS and Linux splash/cairo output can differ, so if CI on `ubuntu-latest` fails the hashes, re-render those PNGs on Linux and update this file.
 
 ## Negative control
 

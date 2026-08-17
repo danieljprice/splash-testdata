@@ -1,6 +1,6 @@
 &DATAOPTS
  BUFFER_DATA=F,
- ICALCQUANTITIES=F,
+ ICALCQUANTITIES=T,
  IRESCALE=T,
  XORIGIN= 3*0.0000000000000000       ,
  TRACK_STRING='           0        ',
@@ -47,8 +47,8 @@
  ICHANGESTYLES=F,
  TILE=T,
  IPAPERSIZE=0          ,
- PAPERSIZEX=  0.0000000000000000     ,
- ASPECTRATIO=  0.0000000000000000     ,
+ PAPERSIZEX=  800.00000000000000     ,
+ ASPECTRATIO= 0.75000000000000000     ,
  IPLOTLEGEND=T,
  IPLOTSTEPLEGEND=F,
  HPOSLEGEND= 0.94999999999999996     ,
@@ -58,7 +58,7 @@
  VPOSTITLE=  1.0000000000000000     ,
  FJUSTTITLE= 0.50000000000000000     ,
  LEGENDTEXT='t=                                                                              ',
- IPAGECOLOURS=0          ,
+ IPAGECOLOURS=1          ,
  CHARHEIGHT=  1.0000000000000000     ,
  LINEWIDTH=0          ,
  FJUSTLEGEND=  1.0000000000000000     ,
@@ -76,7 +76,7 @@
  MAXCOLOUR=16         ,
  MODCOLOUR=1          ,
  USECOLUMNORDER=T,
- IPAPERSIZEUNITS=1          ,
+ IPAPERSIZEUNITS=0          ,
  ADJUSTLIMITSTODEVICE=F,
  ALPHALEGEND= 0.50000000000000000     ,
  YSCALEALT=  1.0000000000000000     ,
@@ -106,8 +106,8 @@
  IAPPLYPROJFORMAT=0          ,
  DOUBLE_RENDERING=F,
  IKERNEL=0          ,
- COLOURBARPOSX= 0.75000000000000000     ,
- COLOURBARPOSY= 0.69999999999999996     ,
+ COLOURBARPOSX= 0.72999999999999998     ,
+ COLOURBARPOSY=  7.4999999999999997E-002,
  COLOURBARLEN= 0.25000000000000000     ,
  COLOURBARFMTSTR='BCMSTV    ',
  COLOURBARWIDTH=  2.0000000000000000     ,
@@ -122,7 +122,7 @@
  IPLOTPARTVEC=T,
  IVECPLOTLEGEND=T,
  HPOSLEGENDVEC=  2.0000000000000000E-002,
- VPOSLEGENDVEC= -1.5000000000000000     ,
+ VPOSLEGENDVEC=  2.0000000000000000     ,
  IPLOTSTREAMLINES=F,
  IPLOTARROWHEADS=T,
  IPLOTSYNCHROTRON=F,
@@ -785,9 +785,9 @@
  SHAPE(32)%TEXT='                                                                                                                        ',
  /
 &CALCOPTS
- CALCSTRING= 35*'                                                                                ',
- CALCLABEL= 35*'                                                                                ',
- CALCUNITSLABEL= 35*'                                        ',
+ CALCSTRING='sqrt((x-x0)**2 + (y-y0)**2 + (z-z0)**2)                                         ','(gamma-1)*density*u                                                             ','sqrt(vx**2 + vy**2 + vz**2)                                                     ', 32*'                                                                                ',
+ CALCLABEL='r                                                                               ','pressure                                                                        ','|v|                                                                             ', 32*'                                                                                ',
+ CALCUNITSLABEL=' [R_{Sun}]                              ',' [erg/cm^3]                             ',' [km/s]                                 ', 32*'                                        ',
  /
 &ANIMOPTS
  NSEQ=0          ,
@@ -809,4 +809,4 @@
  XMAXCOLEND=  0.0000000000000000     ,
  XSECPOS_NOMULTI_END=  0.0000000000000000     ,
  /
-2i_00000
+datafiles/binary_00000
