@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "hash": "phash",
+  "images": {
+    "log_rho_render.png": {
+      "phash": "ef2f907ac0c07ad1",
+      "max_distance": 10
+    },
+    "log_rho_sink0_render.png": {
+      "phash": "ef2f907ac0c07ad1",
+      "max_distance": 10
+    },
+    "log_rho_sink1_render.png": {
+      "phash": "af2dd072c0d07ed1",
+      "max_distance": 15
+    },
+    "log_rho_sink2_render.png": {
+      "phash": "af2dd0cad0d07ed0",
+      "max_distance": 15
+    },
+    "log_rho_v_render.png": {
+      "phash": "af2f907ac0c07bd1",
+      "max_distance": 10
+    },
+    "log_u_render.png": {
+      "phash": "ef2d907ac0d07ad1",
+      "max_distance": 10
+    }
+  },
+  "negative_control": {
+    "file": "bad_plot.png",
+    "phash": "aa55aa55aa43d5aa",
+    "min_distance_vs_any_target": 10
+  }
+}
