@@ -1,6 +1,6 @@
 # splash-testdata
 
-Fixtures for [SPLASH](https://github.com/danieljprice/splash) CLI / render regression tests.
+Files needed for [SPLASH](https://github.com/danieljprice/splash) command line interface and render regression tests.
 
 SPLASH CI clones this repository at **latest `main`** (no pinned release). Keep dumps small (a few MB). Do not add 100 MB science snapshots here.
 
@@ -8,10 +8,14 @@ SPLASH CI clones this repository at **latest `main`** (no pinned release). Keep 
 
 | Path | Purpose |
 |------|---------|
-| `datafiles/binary_00000` | Small Phantom dump (~3 MB; 42255 gas, 2 sinks) used by CI |
-| `config/render_testing.{defaults,limits,units}` | Splash prefix files for this dump |
+| `datafiles/binary_00000` | Small Phantom dump (~3 MB; 42255 gas, 2 sinks) used by render CI |
+| `dataformats/` | One small dump per reader (plus small bug-dir regressions) for `--labels` / `--header` |
+| `config/render_testing.{defaults,limits,units}` | Splash prefix files for the render dump |
 | `control_images/*.png` | Reference PNGs for perceptual-hash comparison |
 | `expected_hashes.json` | Source of truth: `imagehash.phash` hex strings + Hamming tolerances |
+| `expected_formats.json` | Source of truth: expected column labels and a few header tags per dump |
+
+Keep dumps small (a few MB). Do not add 100 MB science snapshots. Ascii conversions in CI are temp files only; do not commit `.ascii` outputs.
 
 ## Updating goldens
 

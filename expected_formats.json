@@ -1,0 +1,947 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "phantom",
+      "file": "datafiles/binary_00000",
+      "format": "phantom",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x [R_{Sun}]",
+        "y [R_{Sun}]",
+        "z [R_{Sun}]",
+        "particle mass [M_{Sun}]",
+        "h [R_{Sun}]",
+        "density [g/cm^3]",
+        "v_x [km/s]",
+        "v_y [km/s]"
+      ],
+      "header": {
+        "nparttot": 42255,
+        "nptmass": 2,
+        "ntypes": 8,
+        "time": 0,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "sphng",
+      "file": "dataformats/sphng/rw_00100",
+      "format": "sphng",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x [au]",
+        "y [au]",
+        "z [au]",
+        "particle mass [M_{Sun}]",
+        "h [au]",
+        "density [g/cm^3]",
+        "v_x [km/s]",
+        "v_y [km/s]"
+      ],
+      "header": {
+        "time": 10000,
+        "gamma": 1
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "gadget",
+      "file": "dataformats/gadget/snapshot_000",
+      "format": "gadget",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "v_x",
+        "v_y",
+        "v_z",
+        "particle mass",
+        "u"
+      ],
+      "header": {
+        "time": 0,
+        "nfiles": 1,
+        "nparttot": 1472,
+        "npart1": 1472
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "gadget_format2",
+      "file": "dataformats/gadget/gad.ic",
+      "format": "gadget",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "v_x",
+        "v_y",
+        "v_z",
+        "u",
+        "B_x"
+      ],
+      "header": {
+        "time": 0,
+        "nfiles": 1,
+        "nparttot": 1000,
+        "npart1": 1000,
+        "mass1": 0.001
+      },
+      "extra_args": [
+        "--format=2"
+      ],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "gadget_multifile",
+      "file": "dataformats/gadget/binary_lowres_000.0",
+      "format": "gadget",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "v_x",
+        "v_y",
+        "v_z",
+        "particle mass",
+        "u"
+      ],
+      "header": {
+        "time": 0,
+        "nfiles": 4,
+        "nparttot": 33277,
+        "npart1": 33277
+      },
+      "extra_args": [
+        "--format=2"
+      ],
+      "companion_files": [
+        "dataformats/gadget/binary_lowres_000.1",
+        "dataformats/gadget/binary_lowres_000.2",
+        "dataformats/gadget/binary_lowres_000.3"
+      ],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "vine_mhd",
+      "file": "dataformats/vine/SPHERE0004",
+      "format": "vine",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "particle mass",
+        "v\\dx",
+        "v\\dy",
+        "h",
+        "u",
+        "density"
+      ],
+      "header": {
+        "time": 4000000,
+        "gamma": 1.01,
+        "npart": 1268,
+        "npart_sph": 1268,
+        "nptmass": 2,
+        "ndim": 2
+      },
+      "extra_args": [
+        "--mhd"
+      ],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "vine_endian",
+      "file": "dataformats/vine/SPH05K_000",
+      "format": "vine",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "particle mass",
+        "v\\dx",
+        "v\\dy",
+        "v\\dz",
+        "h"
+      ],
+      "header": {
+        "time": 0,
+        "gamma": 1.66667,
+        "npart": 5000,
+        "npart_sph": 5000,
+        "ndim": 3
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "vtk",
+      "file": "dataformats/vtk/test.vtk",
+      "format": "vtk",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "u",
+        "vxyz_x",
+        "vxyz_y",
+        "vxyz_z"
+      ],
+      "header": {
+        "npart": 4
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "tipsy",
+      "file": "dataformats/tipsy/testfile.tipsy",
+      "format": "tipsy",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "particle mass",
+        "v_x",
+        "v_y",
+        "v_z",
+        "density"
+      ],
+      "header": {
+        "time": 0,
+        "ndim": 3,
+        "ntot": 300,
+        "ngas": 100,
+        "ndark": 100,
+        "nstar": 100,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "ascii",
+      "file": "dataformats/ascii/testascii",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "column   1",
+        "column   2",
+        "column   3"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_velocities",
+      "file": "dataformats/ascii/velocities.dat",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "z",
+        "y",
+        "h"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_nan",
+      "file": "dataformats/ascii/testnan.dat",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "column   1",
+        "column   2",
+        "column   3",
+        "column   4",
+        "column   5"
+      ],
+      "header": {},
+      "stdout_contains": [
+        "NaN"
+      ],
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_geophys",
+      "file": "dataformats/ascii/test_data.txt",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "column   1",
+        "column   2",
+        "column   3"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_vectors",
+      "file": "dataformats/ascii/snap_00000",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "column   1",
+        "column   2",
+        "column   3",
+        "column   4",
+        "column   5",
+        "column   6",
+        "column   7"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_csv",
+      "file": "dataformats/ascii/tracks.csv",
+      "format": "ascii",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "time",
+        "x R\\_{Sun}",
+        "column   3",
+        "y R\\_{Sun}",
+        "column   5",
+        "z R\\_{Sun}",
+        "column   7",
+        "particle mas"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "urban",
+      "file": "dataformats/ascii/IBh_343_S",
+      "format": "urban",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "v_x",
+        "v_y",
+        "v_z",
+        "particle mass",
+        "h"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "bauswein",
+      "file": "dataformats/bauswein/shen.dat1",
+      "format": "bauswein",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "h",
+        "v_x",
+        "v_y",
+        "v_z",
+        "momentum_x"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "seren",
+      "file": "dataformats/seren/FREEFALL1.su.00001",
+      "format": "seren",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "particle mass",
+        "h",
+        "v_x",
+        "v_y",
+        "v_z"
+      ],
+      "header": {
+        "ptot": 3959,
+        "pgas": 3959,
+        "time": 0,
+        "gamma": 1,
+        "ndim": 3
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "rsph",
+      "file": "dataformats/rsph/rsph3D_00000.dat",
+      "format": "rsph",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "m",
+        "rho",
+        "P",
+        "e",
+        "s",
+        "h"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "aly",
+      "file": "dataformats/aly/ot001.bin",
+      "format": "aly",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "y",
+        "v_x",
+        "v_y",
+        "pressure",
+        "density",
+        "h"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "falcon_multistep",
+      "file": "dataformats/falcon/disc_run_tiny.h5",
+      "format": "falcon",
+      "auto": true,
+      "requires": [
+        "hdf5"
+      ],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "v_x",
+        "v_y",
+        "v_z",
+        "particle mass",
+        "h",
+        "density"
+      ],
+      "header": {
+        "time": 0,
+        "npart": 102,
+        "ntypes": 2,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "amuse_hdf5",
+      "file": "dataformats/amuse/star.hdf5",
+      "format": "amuse_hdf5",
+      "auto": true,
+      "requires": [
+        "hdf5"
+      ],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "mass",
+        "radius",
+        "v_x",
+        "v_y",
+        "v_z"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "gadget_hdf5",
+      "file": "dataformats/swift/earth_impact_000000.hdf5",
+      "format": "gadget_hdf5",
+      "auto": true,
+      "requires": [
+        "hdf5"
+      ],
+      "labels": [
+        "x",
+        "y",
+        "z",
+        "v_x",
+        "v_y",
+        "v_z",
+        "Masses",
+        "density"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "fits",
+      "file": "dataformats/fits/mom0.fits",
+      "format": "fits",
+      "auto": true,
+      "requires": [
+        "fits"
+      ],
+      "labels": [
+        "x",
+        "y",
+        "sigma",
+        "intensity",
+        "flux"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "flash_hdf5",
+      "file": "dataformats/flash/HDF5Testfile.grid0001",
+      "format": "flash_hdf5",
+      "auto": false,
+      "requires": [
+        "hdf5"
+      ],
+      "labels": [],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": false
+    },
+    {
+      "id": "ndspmhd_dustybox",
+      "file": "dataformats/ndspmhd/box_00000.dat",
+      "format": "ndspmhd",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "v_x",
+        "v_y",
+        "v_z",
+        "h",
+        "\\gr",
+        "u",
+        "particle mass"
+      ],
+      "header": {
+        "time": 0,
+        "npart": 100,
+        "ndim": 1,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "ndspmhd_sod",
+      "file": "dataformats/ndspmhd/sshk_00020_nocond.dat",
+      "format": "ndspmhd",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "v_x",
+        "v_y",
+        "v_z",
+        "h",
+        "\\gr",
+        "u",
+        "particle mass"
+      ],
+      "header": {
+        "time": 0.2,
+        "npart": 457,
+        "ndim": 1,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "ndspmhd_mhd",
+      "file": "dataformats/ndspmhd/mshk1_00000.dat",
+      "format": "ndspmhd",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x",
+        "v_x",
+        "v_y",
+        "v_z",
+        "h",
+        "\\gr",
+        "u",
+        "particle mass"
+      ],
+      "header": {
+        "time": 0,
+        "npart": 804,
+        "ndim": 1,
+        "gamma": 2
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_gerrard",
+      "file": "dataformats/ascii/disc_00020",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "time",
+        "itype",
+        "h",
+        "mass",
+        "rho",
+        "x",
+        "y",
+        "z"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_liptai",
+      "file": "dataformats/ascii/oscillate01.ev",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "time",
+        "ekin",
+        "etherm",
+        "emag",
+        "epot",
+        "etot",
+        "totmom",
+        "angtot"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_maxvals",
+      "file": "dataformats/ascii/maxvals.out",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "time",
+        "x [AU]",
+        "y [AU]",
+        "z [AU]",
+        "particle mas",
+        "h [AU]",
+        "density [g/c",
+        "v\\_x [cm/s]"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_output",
+      "file": "dataformats/ascii/output_00001",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "x",
+        "v",
+        "/rho",
+        "P",
+        "cs",
+        "a",
+        "mass",
+        "h"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_luis",
+      "file": "dataformats/ascii/updated_abundances.ev",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "Temperature",
+        "nH2",
+        "nOH",
+        "nH2O",
+        "nCO",
+        "nCO2",
+        "nCH4",
+        "nC2H"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_valentin",
+      "file": "dataformats/ascii/valentin_disc01.ev",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "time",
+        "ekin",
+        "etherm",
+        "emag",
+        "epot",
+        "etot",
+        "totmom",
+        "angtot"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_kieran",
+      "file": "dataformats/ascii/kieran_disc01.ev",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "time",
+        "ekin",
+        "etherm",
+        "emag",
+        "epot",
+        "etot",
+        "totmom",
+        "angtot"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_rao_angm00000",
+      "file": "dataformats/ascii/angm00000",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "radius",
+        "rhogmid",
+        "sigmagas",
+        "<h>/H",
+        "lx",
+        "ly",
+        "lz",
+        "tilt"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "ascii_rao_angm00010",
+      "file": "dataformats/ascii/angm00010",
+      "format": "ascii",
+      "auto": false,
+      "requires": [],
+      "labels": [
+        "radius",
+        "rhogmid",
+        "sigmagas",
+        "<h>/H",
+        "lx",
+        "ly",
+        "lz",
+        "tilt"
+      ],
+      "header": {},
+      "extra_args": [],
+      "convert_ascii": false,
+      "expect_success": true
+    },
+    {
+      "id": "phantom_boundary",
+      "file": "dataformats/phantom/yep_00013",
+      "format": "phantom",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x [au]",
+        "y [au]",
+        "z [au]",
+        "particle mass [M_{Sun}]",
+        "h [au]",
+        "density [g/cm^3]"
+      ],
+      "header": {
+        "time": 0.008171572,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "phantom_dust",
+      "file": "dataformats/phantom/box0001",
+      "format": "phantom",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x [au]",
+        "y [au]",
+        "z [au]",
+        "particle mass [M_{Sun}]",
+        "h [au]",
+        "density [g/cm^3]"
+      ],
+      "header": {
+        "time": 0.1,
+        "gamma": 0
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "phantom_ngas",
+      "file": "dataformats/phantom/w_v1_00090",
+      "format": "phantom",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x [au]",
+        "y [au]",
+        "z [au]",
+        "particle mass [M_{Sun}]",
+        "h [au]",
+        "density [g/cm^3]",
+        "v_x [km/s]",
+        "v_y [km/s]"
+      ],
+      "header": {
+        "nparttot": 27154,
+        "nptmass": 1,
+        "ntypes": 7,
+        "time": 90,
+        "gamma": 1.66667
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    },
+    {
+      "id": "phantom_hybrid",
+      "file": "dataformats/phantom/dischybrid_00000.tmp",
+      "format": "phantom",
+      "auto": true,
+      "requires": [],
+      "labels": [
+        "x [au]",
+        "y [au]",
+        "z [au]",
+        "particle mass [M_{Sun}]",
+        "h [au]",
+        "density [g/cm^3]",
+        "dustfrac1",
+        "dustfrac2"
+      ],
+      "header": {
+        "nparttot": 12000,
+        "nptmass": 1,
+        "ntypes": 28,
+        "time": 0,
+        "gamma": 1
+      },
+      "extra_args": [],
+      "convert_ascii": true,
+      "expect_success": true
+    }
+  ]
+}
