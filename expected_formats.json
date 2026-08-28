@@ -3,7 +3,7 @@
   "cases": [
     {
       "id": "phantom",
-      "file": "datafiles/binary_00000",
+      "file": "dataformats/phantom/binary_00000",
       "format": "phantom",
       "auto": true,
       "requires": [],

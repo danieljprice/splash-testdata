@@ -8,7 +8,7 @@ SPLASH CI clones this repository at **latest `main`** (no pinned release). Keep 
 
 | Path | Purpose |
 |------|---------|
-| `datafiles/binary_00000` | Small Phantom dump (~3 MB; 42255 gas, 2 sinks) used by render CI |
+| `dataformats/phantom/binary_00000` | Small Phantom dump (~3 MB; 42255 gas, 2 sinks) used by render CI |
 | `dataformats/` | One small dump per reader (plus small bug-dir regressions) for `--labels` / `--header` |
 | `config/render_testing.{defaults,limits,units}` | Splash prefix files for the render dump |
 | `control_images/*.png` | Reference PNGs for perceptual-hash comparison |
@@ -24,7 +24,7 @@ Keep dumps small (a few MB). Do not add 100 MB science snapshots. Ascii conversi
 3. Recompute hashes with `imagehash.phash` and update `expected_hashes.json`.
 4. Commit and push to `main`. Splash CI picks up the change on the next run.
 
-Current `control_images/` (except `badplot.png`) were rendered from `datafiles/binary_00000` with the prefix files in `config/`. macOS and Linux splash/cairo output can differ, so if CI on `ubuntu-latest` fails the hashes, re-render those PNGs on Linux and update this file.
+Current `control_images/` (except `badplot.png`) were rendered from `dataformats/phantom/binary_00000` with the prefix files in `config/`. macOS and Linux splash/cairo output can differ, so if CI on `ubuntu-latest` fails the hashes, re-render those PNGs on Linux and update this file.
 
 ## Negative control
 
