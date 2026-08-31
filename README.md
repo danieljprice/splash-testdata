@@ -17,12 +17,11 @@ SPLASH CI clones this repository at **latest `main`** (no pinned release). Keep 
 
 Keep dumps small (a few MB). Do not add 100 MB science snapshots. Ascii conversions in CI are temp files only; do not commit `.ascii` outputs.
 
-## Updating goldens
+## Updating reference images
 
-1. Re-render on **Linux** (`ubuntu-latest` or similar), never treat macOS splash output as goldens (fonts/cairo differ).
-2. Replace files under `control_images/` as needed.
-3. Recompute hashes with `imagehash.phash` and update `expected_hashes.json`.
-4. Commit and push to `main`. Splash CI picks up the change on the next run.
+1. Replace files under `control_images/` as needed.
+2. Recompute hashes with `imagehash.phash` and update `expected_hashes.json`.
+3. Commit and push to `main`. Splash CI picks up the change on the next run.
 
 Current `control_images/` (except `badplot.png`) were rendered from `dataformats/phantom/binary_00000` with the prefix files in `config/`. macOS and Linux splash/cairo output can differ, so if CI on `ubuntu-latest` fails the hashes, re-render those PNGs on Linux and update this file.
 
